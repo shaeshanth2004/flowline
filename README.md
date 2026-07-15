@@ -80,3 +80,5 @@ Open http://localhost:5173, register an account, create a project, add tasks, dr
 - Designed a relational data model (User → Project → Task) in MongoDB using Mongoose schemas and validation
 - Implemented protected client and server routes, password hashing with bcrypt, and token-based session handling
 - Deployed a production build across Vercel (frontend) and Render (backend) with environment-based configuration
+
+testing....
