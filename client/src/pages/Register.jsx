@@ -35,12 +35,12 @@ export default function Register() {
         </div>
         <form onSubmit={handleSubmit} className="space-y-4 bg-white border border-ink/10 rounded-2xl p-6">
           <div>
-            <label className="block text-xs font-medium text-ink/60 mb-1">Name</label>
+              <label className="block text-xs font-medium text-ink/60 dark:text-gray-300 mb-1">Name</label>
             <input
               required
               value={name}
               onChange={(e) => setName(e.target.value)}
-              className="focus-ring w-full rounded-lg border border-ink/15 px-3 py-2 text-sm"
+                className="focus-ring w-full rounded-lg border border-ink/15 px-3 py-2 text-sm bg-white dark:bg-gray-700 dark:text-gray-100"
               placeholder="Ada Lovelace"
             />
           </div>
@@ -71,7 +71,7 @@ export default function Register() {
           <button
             type="submit"
             disabled={loading}
-            className="focus-ring w-full py-2.5 rounded-full bg-ink text-white text-sm font-medium hover:bg-ink/90 disabled:opacity-50"
+              className="focus-ring w-full py-2.5 rounded-full bg-ink text-white dark:bg-amber-500 dark:text-black text-sm font-medium hover:bg-ink/90 disabled:opacity-50"
           >
             {loading ? "Creating account…" : "Create account"}
           </button>

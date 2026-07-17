@@ -80,7 +80,7 @@ export default function Board() {
     <div className="min-h-screen">
       <Navbar />
       <main className="max-w-6xl mx-auto px-6 py-10">
-        <Link to="/" className="text-sm text-ink/50 hover:text-ink mb-4 inline-block">
+        <Link to="/" className="text-sm text-ink/50 dark:text-gray-300 hover:text-ink mb-4 inline-block">
           ← All projects
         </Link>
         <div className="flex items-center justify-between mb-8">
@@ -90,7 +90,7 @@ export default function Board() {
           </div>
           <button
             onClick={openNew}
-            className="focus-ring px-4 py-2 rounded-full bg-ink text-white text-sm font-medium hover:bg-ink/90"
+            className="focus-ring px-4 py-2 rounded-full bg-ink text-white dark:bg-amber-500 dark:text-black text-sm font-medium hover:bg-ink/90"
           >
             New task
           </button>
@@ -118,7 +118,7 @@ export default function Board() {
                     />
                   ))}
                   {colTasks.length === 0 && (
-                    <div className="text-xs text-ink/30 border border-dashed border-ink/15 rounded-xl py-6 text-center">
+                    <div className="text-xs text-ink/30 dark:text-gray-400 border border-dashed border-ink/15 dark:border-ink/20 rounded-xl py-6 text-center">
                       Nothing here
                     </div>
                   )}

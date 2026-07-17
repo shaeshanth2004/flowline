@@ -6,10 +6,18 @@ body {
   @apply bg-[#f6f4ef] text-ink font-sans antialiased;
 }
 
+.dark body {
+  @apply bg-gray-900 text-gray-100;
+}
+
 ::selection {
   @apply bg-amber-400/30;
 }
 
 .focus-ring {
   @apply outline-none focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:ring-offset-2 focus-visible:ring-offset-[#f6f4ef];
+}
+
+.dark .focus-ring {
+  @apply focus-visible:ring-offset-gray-900;
 }

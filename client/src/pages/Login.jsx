@@ -32,26 +32,26 @@ export default function Login() {
           <h1 className="font-display font-semibold text-2xl">Welcome back</h1>
           <p className="text-ink/50 text-sm mt-1">Log in to your Flowline workspace</p>
         </div>
-        <form onSubmit={handleSubmit} className="space-y-4 bg-white border border-ink/10 rounded-2xl p-6">
+        <form onSubmit={handleSubmit} className="space-y-4 bg-white dark:bg-gray-800 border border-ink/10 dark:border-ink/20 rounded-2xl p-6">
           <div>
-            <label className="block text-xs font-medium text-ink/60 mb-1">Email</label>
+            <label className="block text-xs font-medium text-ink/60 dark:text-gray-300 mb-1">Email</label>
             <input
               type="email"
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="focus-ring w-full rounded-lg border border-ink/15 px-3 py-2 text-sm"
+              className="focus-ring w-full rounded-lg border border-ink/15 px-3 py-2 text-sm bg-white dark:bg-gray-700 dark:text-gray-100"
               placeholder="you@example.com"
             />
           </div>
           <div>
-            <label className="block text-xs font-medium text-ink/60 mb-1">Password</label>
+            <label className="block text-xs font-medium text-ink/60 dark:text-gray-300 mb-1">Password</label>
             <input
               type="password"
               required
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="focus-ring w-full rounded-lg border border-ink/15 px-3 py-2 text-sm"
+              className="focus-ring w-full rounded-lg border border-ink/15 px-3 py-2 text-sm bg-white dark:bg-gray-700 dark:text-gray-100"
               placeholder="••••••••"
             />
           </div>
@@ -59,7 +59,7 @@ export default function Login() {
           <button
             type="submit"
             disabled={loading}
-            className="focus-ring w-full py-2.5 rounded-full bg-ink text-white text-sm font-medium hover:bg-ink/90 disabled:opacity-50"
+            className="focus-ring w-full py-2.5 rounded-full bg-ink text-white dark:bg-amber-500 dark:text-black text-sm font-medium hover:bg-ink/90 disabled:opacity-50"
           >
             {loading ? "Logging in…" : "Log in"}
           </button>

@@ -62,7 +62,7 @@ export default function Dashboard() {
         {showForm && (
           <form
             onSubmit={handleCreate}
-            className="mb-8 bg-white border border-ink/10 rounded-2xl p-5 grid gap-3 sm:grid-cols-[1fr_1fr_auto]"
+            className="mb-8 bg-white dark:bg-gray-800 border border-ink/10 dark:border-ink/20 rounded-2xl p-5 grid gap-3 sm:grid-cols-[1fr_1fr_auto]"
           >
             <input
               autoFocus
@@ -89,7 +89,7 @@ export default function Dashboard() {
         {loading ? (
           <p className="text-ink/40 text-sm">Loading projects…</p>
         ) : projects.length === 0 ? (
-          <div className="text-center py-20 bg-white rounded-2xl border border-dashed border-ink/15">
+          <div className="text-center py-20 bg-white dark:bg-gray-800 rounded-2xl border border-dashed border-ink/15 dark:border-ink/20">
             <p className="font-display text-lg mb-1">No projects yet</p>
             <p className="text-ink/50 text-sm">Create your first project to start tracking tasks.</p>
           </div>

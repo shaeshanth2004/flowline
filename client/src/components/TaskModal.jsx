@@ -25,38 +25,38 @@ export default function TaskModal({ initial, onClose, onSave }) {
 
   return (
     <div className="fixed inset-0 bg-ink/40 backdrop-blur-sm flex items-center justify-center p-4 z-20">
-      <div className="bg-white rounded-2xl w-full max-w-md p-6 shadow-xl">
+      <div className="bg-white dark:bg-gray-800 rounded-2xl w-full max-w-md p-6 shadow-xl">
         <h3 className="font-display font-semibold text-lg mb-4">
           {initial ? "Edit task" : "New task"}
         </h3>
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>
-            <label className="block text-xs font-medium text-ink/60 mb-1">Title</label>
+            <label className="block text-xs font-medium text-ink/60 dark:text-gray-300 mb-1">Title</label>
             <input
               autoFocus
               value={title}
               onChange={(e) => setTitle(e.target.value)}
-              className="focus-ring w-full rounded-lg border border-ink/15 px-3 py-2 text-sm"
+              className="focus-ring w-full rounded-lg border border-ink/15 px-3 py-2 text-sm bg-white dark:bg-gray-700 dark:text-gray-100"
               placeholder="e.g. Design landing page"
             />
           </div>
           <div>
-            <label className="block text-xs font-medium text-ink/60 mb-1">Description</label>
+            <label className="block text-xs font-medium text-ink/60 dark:text-gray-300 mb-1">Description</label>
             <textarea
               value={description}
               onChange={(e) => setDescription(e.target.value)}
               rows={3}
-              className="focus-ring w-full rounded-lg border border-ink/15 px-3 py-2 text-sm resize-none"
+              className="focus-ring w-full rounded-lg border border-ink/15 px-3 py-2 text-sm resize-none bg-white dark:bg-gray-700 dark:text-gray-100"
               placeholder="Optional details"
             />
           </div>
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="block text-xs font-medium text-ink/60 mb-1">Priority</label>
+              <label className="block text-xs font-medium text-ink/60 dark:text-gray-300 mb-1">Priority</label>
               <select
                 value={priority}
                 onChange={(e) => setPriority(e.target.value)}
-                className="focus-ring w-full rounded-lg border border-ink/15 px-3 py-2 text-sm bg-white"
+                className="focus-ring w-full rounded-lg border border-ink/15 px-3 py-2 text-sm bg-white dark:bg-gray-700 dark:text-gray-100"
               >
                 <option value="low">Low</option>
                 <option value="medium">Medium</option>
@@ -64,7 +64,7 @@ export default function TaskModal({ initial, onClose, onSave }) {
               </select>
             </div>
             <div>
-              <label className="block text-xs font-medium text-ink/60 mb-1">Due date</label>
+              <label className="block text-xs font-medium text-ink/60 dark:text-gray-300 mb-1">Due date</label>
               <input
                 type="date"
                 value={dueDate}

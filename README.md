@@ -15,12 +15,6 @@ MongoDB · Mongoose · JWT · bcrypt
 - Protected frontend routes (redirect to login if not authenticated)
 - Clean, responsive board UI
 
-## Why this is a good resume project
-
-It touches the full stack end to end: schema design (User → Project → Task,
-1-to-many relationships), a REST API with auth middleware, password hashing,
-token-based auth, protected client-side routing, and a real UI built on
-component + context patterns — not just a CRUD-with-no-auth toy app.
 
 ## Project structure
 
@@ -64,21 +58,3 @@ npm run dev         # starts on http://localhost:5173
 ```
 
 The client is pre-configured to proxy `/api` requests to `http://localhost:5000` (see `vite.config.js`).
-
-### 4. Try it
-Open http://localhost:5173, register an account, create a project, add tasks, drag them across statuses.
-
-## Deploying (free tier friendly)
-
-- **Database:** MongoDB Atlas (free M0 cluster)
-- **Backend:** Render or Railway — deploy the `server/` folder, set `MONGODB_URI`, `JWT_SECRET`, and `PORT` env vars
-- **Frontend:** Vercel or Netlify — deploy the `client/` folder, set `VITE_API_URL` to your deployed backend URL
-
-## Resume bullet ideas
-
-- Built a full-stack task management app (React, Node/Express, MongoDB) with JWT authentication and role-scoped REST APIs
-- Designed a relational data model (User → Project → Task) in MongoDB using Mongoose schemas and validation
-- Implemented protected client and server routes, password hashing with bcrypt, and token-based session handling
-- Deployed a production build across Vercel (frontend) and Render (backend) with environment-based configuration
-
-testing....
